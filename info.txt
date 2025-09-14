@@ -1,0 +1,2 @@
+ollama default จะยังไม่มี model ต้องติดตั้งเพิ่ม
+docker exec -it ollama ollama pull llama3
